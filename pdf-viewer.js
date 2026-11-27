@@ -183,7 +183,7 @@
     return;
   }
   window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/vendor/pdfjs/pdf.worker.min.js';
-  window.pdfjsLib.getDocument({ url: 'assets/aurelia/financial-analysis.pdf', isEvalSupported: false }).promise.then(async document => {
+  window.pdfjsLib.getDocument({ url: container.dataset.reportUrl || 'assets/aurelia/financial-analysis.pdf', isEvalSupported: false }).promise.then(async document => {
     for (let number = 1; number <= document.numPages; number += 1) {
       const page = await document.getPage(number);
       const element = window.document.createElement('div');
