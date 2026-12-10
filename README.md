@@ -1,51 +1,34 @@
-# Wafa Abdullah — Professional Portfolio
+# Wafa Abdullah — Portfolio
 
-A lightweight, responsive portfolio website for **Wafa Abdullah** — Finance, Data Analysis & Business Intelligence.
+A GitHub Pages portfolio for Wafa Abdullah: Finance, Data Analysis and Business Intelligence. The site is static, responsive and does not require a backend or paid libraries.
 
-## Files
+## Website
 
-- `index.html` — Website structure and content
-- `aurelia.html` — Aurelia project details and embedded previews
-- `kubeu.html` — Financial Performance Analysis & ERP Demonstration project page
-- `kubeu.css` — Responsive styles for the Kubeu case study and ERP preview
-- `aurelia.css` — Page-specific responsive styles using the existing design system
-- `pdf-viewer.js`, `pdf-viewer.css` — Read-only PDF page navigation, scrolling and zoom
-- `assets/vendor/pdfjs/` — PDF.js 3.11.174 browser library, worker and license
-- `style.css` — Responsive editorial/finance design system
-- `projects.js` — Project data; add future projects here
-- `script.js` — Menu, filters, animation and active navigation
-- `assets/aurelia/` — Supplied interactive dashboard HTML and print-ready report PDF
-- `assets/kubeu/kubeu-financial-analysis.pdf` — Kubeu FY2023–FY2025 financial and cost analysis report
-- `assets/kubeu/kubeu-erp-finance.html` — Standalone, self-contained Kubeu finance ERP demonstration
-- `profile.jpg` — Homepage portrait image
-- `assets/documents/Wafa-Abdullah-CV.pdf` — Add the CV PDF here to complete the existing homepage download link
+`index.html` is the continuous, scroll-driven portfolio. It keeps the original navy, blue, beige, cream and warm-paper palette while using editorial typography, a compact sticky navigation, a reading-progress indicator, animated section reveals and a keyboard-accessible horizontal project rail. Animations honor `prefers-reduced-motion`.
 
-The Aurelia viewer renders the supplied PDF without visible download, print or edit controls. GitHub Pages is public, so the PDF and dashboard data cannot be protected against saving, copying or screenshots.
+The project rail presents all five project areas. Every “Explore Project” action opens an internal `#project/<id>` detail view in this same page; it does not navigate to a separate page or open a new tab. The History API supports browser Back/Forward and direct hash links after refresh. Returning to the project rail restores its previous page and horizontal gallery position. The shared site header, progress indicator and footer stay in place while a case study is open, and Previous/Next Project controls move between details internally.
 
-The Kubeu project embeds its supplied single-file ERP demonstration and also provides it as a standalone HTML page. The demo runs entirely in the browser without a backend or database; it uses illustrative and derived entries, accepts any non-empty password, and does not persist new entries after reload. Do not use it for real or sensitive business data.
+The two completed case studies reuse the content from `aurelia.html` and `kubeu.html`, including report previews and the interactive dashboard/ERP iframe. The three future areas—Valuation Framework, Power BI Financial Dashboard and Excel Data Analysis—remain explicitly marked “In preparation”; their detail views describe the status honestly and contain no fabricated findings, screenshots, workbooks or functionality. The original standalone case-study source pages and all report, dashboard, ERP and PDF-reader assets are retained.
 
-## Publish with GitHub Pages
+The credential section expands into a readable text-detail dialog. No scanned certificate images were present in the repository or currently supplied files, so the cards are typographic overviews rather than fabricated certificate reproductions.
 
-1. Upload every file and folder in this project to the root of your GitHub repository.
-2. In the repository open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then press **Save**.
-5. GitHub will show your live site link after deployment.
+## Key source files
 
-## Add your photo
+- `index.html` — portfolio structure, verified profile/experience/education content and contact links.
+- `style.css` — responsive design system, project rail and reduced-motion/accessibility behavior.
+- `script.js` — navigation, scroll progress, section reveals, horizontal project controls, internal History API router, dynamically mounted case studies, and credential dialog.
+- `projects.js` — the two supplied case studies and three explicitly planned project areas.
+- `aurelia.html`, `aurelia.css` — Aurelia financial case study and embedded dashboard/PDF.
+- `kubeu.html`, `kubeu.css` — Financial Performance Analysis & ERP Demonstration and its embedded preview.
+- `pdf-viewer.js`, `pdf-viewer.css`, `assets/vendor/pdfjs/` — local, read-only PDF preview library and controls.
+- `assets/previews/` — optimized WebP screenshots rendered from the supplied reports/dashboard/ERP for project browsing.
+- `profile.jpg` — supplied portfolio portrait.
+- `Wafa_Abdullah_CV,.pdf` — existing CV. Its comma in the source filename is URL encoded by the homepage link.
 
-Upload your photo into `assets/images/` and name it `profile.jpg`. Then replace the `portrait-placeholder` block in `index.html` with:
+## Publish on GitHub Pages
 
-```html
-<img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Wafa Abdullah" />
-```
+Upload the contents of the ZIP to the root of the existing repository. Keep the repository name and existing GitHub Pages configuration unchanged. GitHub Pages should publish the `main` branch from `/(root)`. The portfolio homepage is the repository root URL; no homepage link should point to `index.html`.
 
-Add this CSS to `style.css`:
+## Verification
 
-```css
-.profile-photo { height: 400px; width: min(310px, 65%); object-fit: cover; border-radius: 50% 50% 0 0; outline: 1px solid rgba(231,226,206,.7); outline-offset: 11px; }
-```
-
-## Add project links
-
-The featured Aurelia project links to `aurelia.html`; the Kubeu project links to `kubeu.html`. Their supplied reports and demos are stored under `assets/aurelia/` and `assets/kubeu/`. Future project cards can be linked by updating their objects in `projects.js`.
+The finished package is intended to work as static files. For local review, run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. Test `/#project/aurelia`, `/#project/kubeu`, and each planned project hash directly, including refresh, browser Back/Forward, and return-to-gallery scroll restoration. Check the header navigation and internal report/ERP anchors at desktop, tablet/iPad and mobile widths. No build step or backend is required.

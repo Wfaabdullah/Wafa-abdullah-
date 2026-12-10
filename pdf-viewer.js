@@ -1,4 +1,5 @@
 (() => {
+  window.__portfolioPdfCleanup?.();
   const container = document.getElementById('pdf-reader');
   if (!container) return;
 
@@ -23,6 +24,7 @@
   let scrollFrame;
   let textRequest = 0;
   let requestedTextPage = 0;
+  let disposed = false;
 
   const setStatus = message => { status.textContent = message; };
   const updateText = async () => {
@@ -177,6 +179,23 @@
     }
   };
 
+  const onWindowResize = () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const anchor = captureAnchor();
+      layout();
+      restoreAnchor(anchor);
+    }, 180);
+  };
+  window.addEventListener('resize', onWindowResize, { passive: true });
+  window.__portfolioPdfCleanup = () => {
+    disposed = true;
+    window.removeEventListener('resize', onWindowResize);
+    clearTimeout(resizeTimer);
+    if (observer) observer.disconnect();
+    model.forEach(cancelRender);
+  };
+
   controls.forEach(button => { button.disabled = true; });
   if (!window.pdfjsLib) {
     setStatus('The report viewer could not load. Please reload the page and try again.');
@@ -185,7 +204,9 @@
   window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/vendor/pdfjs/pdf.worker.min.js';
   window.pdfjsLib.getDocument({ url: container.dataset.reportUrl || 'assets/aurelia/financial-analysis.pdf', isEvalSupported: false }).promise.then(async document => {
     for (let number = 1; number <= document.numPages; number += 1) {
+      if (disposed) return;
       const page = await document.getPage(number);
+      if (disposed) return;
       const element = window.document.createElement('div');
       element.className = 'pdf-reader-page';
       element.dataset.page = String(number);
@@ -212,14 +233,6 @@
     viewport.addEventListener('scroll', () => {
       if (scrollFrame) return;
       scrollFrame = requestAnimationFrame(() => { scrollFrame = null; updateCurrentFromScroll(); });
-    }, { passive: true });
-    window.addEventListener('resize', () => {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => {
-        const anchor = captureAnchor();
-        layout();
-        restoreAnchor(anchor);
-      }, 180);
     }, { passive: true });
   }).catch(error => {
     console.error('Unable to load PDF report:', error);

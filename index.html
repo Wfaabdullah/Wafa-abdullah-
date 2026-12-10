@@ -1,130 +1,166 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Wafa Abdullah — Finance graduate interested in financial analysis, data analytics, and business intelligence." />
-  <meta name="keywords" content="Wafa Abdullah, Finance, Data Analysis, Business Intelligence, Power BI, Excel, Financial Analysis" />
-  <meta property="og:title" content="Wafa Abdullah | Finance, Data Analysis & Business Intelligence" />
-  <meta property="og:description" content="Portfolio of Wafa Abdullah — finance, data analysis and business intelligence." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Wafa Abdullah — Finance, Financial Analysis, Data Analytics and Business Intelligence." />
   <meta name="theme-color" content="#112250" />
-  <title>Wafa Abdullah | Finance, Data Analysis &amp; Business Intelligence</title>
+  <meta property="og:title" content="Wafa Abdullah — Finance, Data Analysis & Business Intelligence" />
+  <meta property="og:description" content="A considered portfolio of financial analysis, reporting and business intelligence work." />
+  <meta property="og:image" content="profile.jpg" />
+  <title>Wafa Abdullah — Finance, Data Analysis &amp; Business Intelligence</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23112250'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='Georgia' font-size='45' fill='%23E7E2CE'%3EWA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="aurelia.css" />
+  <link rel="stylesheet" href="pdf-viewer.css" />
+  <link rel="stylesheet" href="kubeu.css" />
+  <script defer src="assets/vendor/pdfjs/pdf.min.js"></script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
   <header class="site-header" id="top">
-    <a class="brand" href="#home" aria-label="Wafa Abdullah, home">Wafa <span>Abdullah</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr-only">Open menu</span></button>
-    <nav id="site-nav" aria-label="Primary navigation">
-      <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#analytics">Analytics</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+    <a class="brand" href="#home" aria-label="Wafa Abdullah — home"><span class="brand-mark">W</span><span>Wafa <em>Abdullah</em></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
     </nav>
-    <a class="header-contact" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
+    <a class="header-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
   </header>
 
   <main id="main">
+    <div id="portfolio-home">
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="hero-copy reveal">
-        <h1 id="hero-title">Wafa<br /><em>Abdullah</em></h1>
-        <div class="hero-rule"></div>
-        <p class="hero-role">Finance Graduate | Financial Analysis | Data Analytics</p>
-        <p class="hero-text">Finance graduate with a background in financial reporting, budgeting, and data analysis. My academic projects and internship experience have strengthened my ability to work with financial information, assess business performance, and communicate findings through clear reports and visualizations.</p>
-        <p class="hero-text">I work with Microsoft Excel and Power BI, and I am interested in developing further in financial analysis, business intelligence, and data-driven decision-making.</p>
-        <div class="hero-actions"><a class="btn btn-accent" href="#projects">Explore my work <span>→</span></a><a class="text-link light" href="#contact">Let’s connect <span>↗</span></a></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="status-dot" aria-hidden="true"></span> Portfolio · Riyadh, Saudi Arabia</p>
+        <h1 id="hero-title"><span>Wafa</span><em>Abdullah</em></h1>
+        <p class="hero-position">Finance <i>·</i> Data Analysis <i>·</i> Business Intelligence</p>
+        <p class="hero-summary">I’m interested in how financial information can be organized, understood and made useful for better decisions.</p>
+        <div class="hero-actions"><a class="button button-cream" href="#projects">Explore selected work <span aria-hidden="true">↓</span></a><a class="text-link text-link-light" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
       </div>
-      <div class="hero-visual reveal">
-  <img class="profile-photo" src="profile.jpg" alt="Wafa Abdullah" fetchpriority="high" decoding="async" />
-        <div class="chart-card chart-main"><div class="chart-label">Financial analysis</div><svg viewBox="0 0 360 190" aria-hidden="true"><g class="grid-lines"><path d="M0 35H360M0 80H360M0 125H360M0 170H360"/></g><path class="area" d="M0,148 C25,139 35,127 62,134 S96,102 119,111 S155,88 177,101 S218,70 242,79 S280,42 305,58 S340,27 360,35 L360,190 L0,190Z"/><path class="chart-line" d="M0,148 C25,139 35,127 62,134 S96,102 119,111 S155,88 177,101 S218,70 242,79 S280,42 305,58 S340,27 360,35"/><g class="chart-dots"><circle cx="62" cy="134" r="4"/><circle cx="177" cy="101" r="4"/><circle cx="305" cy="58" r="4"/></g></svg><div class="chart-years"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span></div></div>
-        <div class="data-note"><span class="note-num">01</span><span>Insight-led<br />analysis</span></div>
-      </div>
-      <div class="hero-side"><a href="https://www.linkedin.com/in/wfaabdullah" target="_blank" rel="noopener" aria-label="LinkedIn profile">in</a><a href="mailto:iiwafa003@gmail.com" aria-label="Email Wafa">✉</a></div>
+      <figure class="hero-portrait">
+        <div class="portrait-mat"><img src="profile.jpg" alt="Portrait of Wafa Abdullah" fetchpriority="high" decoding="async" /></div>
+        <figcaption><span>Wafa Abdullah</span><span>Finance · Analysis · BI</span></figcaption>
+        <span class="portrait-index" aria-hidden="true">01 / PROFILE</span>
+      </figure>
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-line" aria-hidden="true"></span><span>Scroll to explore</span><span aria-hidden="true">↓</span></a>
+      <span class="hero-coordinate" aria-hidden="true">24°42′ N&nbsp; 46°40′ E</span>
     </section>
 
-    <section class="intro-strip" aria-label="Professional summary"><div><span>Based in</span><strong>Riyadh, Saudi Arabia</strong></div><div><span>Focus</span><strong>Finance + Business Intelligence</strong></div><div><span>Education</span><strong>Finance · 2020 – 2026</strong></div><a href="Wafa_Abdullah_CV%2C.pdf" class="download-cv" download="Wafa-Abdullah-CV.pdf" aria-label="Download Wafa Abdullah's CV as a PDF">Download CV <span aria-hidden="true">↓</span></a></section>
-
-    <section class="section about" id="about">
-      <div class="section-heading reveal"><p class="eyebrow">01 — About</p><h2>Financial thinking,<br /><em>made actionable.</em></h2></div>
-      <div class="about-content reveal"><p class="lead">I am a Finance graduate with an interest in financial analysis, financial reporting, and data analytics.</p><p>I enjoy working with financial data, understanding business performance, and using tools such as Microsoft Excel and Power BI to organize information and present clear, meaningful insights.</p><p class="profile-languages"><strong>Languages</strong> Arabic (native) · English (excellent) · Chinese (intermediate, HSK Level 3)</p><a class="text-link" href="#contact">Start a conversation <span>→</span></a></div>
-      <div class="capability-row reveal"><article><span>01</span><h3>Finance</h3><p>Statements, corporate finance and performance analysis.</p></article><article><span>02</span><h3>Data Analysis</h3><p>Structured analysis that reveals meaningful patterns.</p></article><article><span>03</span><h3>Power BI</h3><p>Clear dashboards for informed business decisions.</p></article><article><span>04</span><h3>Excel</h3><p>Practical models, reports and financial data work.</p></article></div>
+    <section class="intro-strip" aria-label="Profile summary">
+      <div><span>Based in</span><strong>Riyadh, Saudi Arabia</strong></div>
+      <div><span>Focus</span><strong>Finance + Business Intelligence</strong></div>
+      <div><span>Education</span><strong>Finance · 2020–2026</strong></div>
+      <a class="cv-link" href="Wafa_Abdullah_CV%2C.pdf" download="Wafa-Abdullah-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
     </section>
 
-    <section class="section expertise" id="expertise">
-      <div class="section-heading reveal"><p class="eyebrow">02 — Expertise</p><h2>Areas of<br /><em>analytical focus.</em></h2></div>
-      <div class="expertise-list reveal">
-        <details open><summary><span>01</span><h3>Financial Analysis</h3><i>+</i></summary><div class="detail-content"><p>Interpreting financial statements to assess operational and financial performance.</p><div class="tags"><span>Financial Statements</span><span>Ratio Analysis</span><span>Trend Analysis</span><span>Profitability</span><span>Liquidity</span><span>Solvency</span><span>Cash Flow</span></div></div></details>
-        <details><summary><span>02</span><h3>Corporate Finance</h3><i>+</i></summary><div class="detail-content"><p>Building an analytical understanding of capital allocation and corporate finance principles.</p><div class="tags"><span>WACC</span><span>CAPM</span><span>Cost of Capital</span><span>Capital Budgeting</span><span>Working Capital</span><span>Free Cash Flow</span></div></div></details>
-        <details><summary><span>03</span><h3>Valuation</h3><i>+</i></summary><div class="detail-content"><p>Applying valuation frameworks to support structured investment and corporate finance analysis.</p><div class="tags"><span>DCF</span><span>Dividend Discount Model</span><span>P/E</span><span>EV/EBITDA</span><span>P/B</span><span>P/S</span></div></div></details>
-        <details><summary><span>04</span><h3>Data &amp; Business Intelligence</h3><i>+</i></summary><div class="detail-content"><p>Transforming financial data into clear, visual and usable business intelligence.</p><div class="tags"><span>Power BI</span><span>Excel</span><span>Data Visualization</span><span>Dashboard Development</span><span>Financial Modeling</span><span>Data Interpretation</span></div></div></details>
-      </div>
-    </section>
-
-    <section class="section experience" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading reveal"><p class="eyebrow">03 — Professional experience</p><h2 id="experience-title">Finance in<br /><em>practice.</em></h2></div>
-      <article class="experience-card reveal">
-        <div class="experience-card-heading"><div><p class="eyebrow">Finance Intern · Internship</p><h3>Ensan Charity</h3></div><span class="experience-dates">Jun — Aug 2026</span></div>
-        <p class="experience-location">Al Kharj, Riyadh, Saudi Arabia · On-site</p>
-        <ul>
-          <li>Prepared and reviewed financial statements, supporting budgeting and financial planning.</li>
-          <li>Analyzed financial data in Excel to support reporting and financial analysis.</li>
-          <li>Used Power BI to monitor performance, visualize financial data and present key insights.</li>
-          <li>Developed practical finance tools, including a Smart Savings Dashboard and a Monthly Financial Planner.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="section projects" id="projects">
-      <div class="projects-top reveal"><div class="section-heading"><p class="eyebrow">04 — Selected work</p><h2>Projects with<br /><em>purpose.</em></h2></div><div class="project-filters" aria-label="Filter projects"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="financial-analysis">Financial Analysis</button><button class="filter" data-filter="financial-modeling">Financial Modeling</button><button class="filter" data-filter="data-visualization">Data Visualization</button><button class="filter" data-filter="valuation">Valuation</button><button class="filter" data-filter="power-bi">Power BI</button><button class="filter" data-filter="excel">Excel</button><button class="filter" data-filter="research">Research</button></div></div>
-      <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
-    </section>
-
-    <section class="section analytics" id="analytics">
-      <div class="analytics-intro reveal"><p class="eyebrow">05 — Analytics approach</p><h2>From raw figures<br />to <em>clear perspective.</em></h2><p>My approach brings financial data, disciplined analysis and concise visualization together. The visual below is illustrative only and does not represent a real company or financial outcome.</p></div>
-      <div class="analytics-board reveal"><div class="board-header"><span>Illustrative financial dashboard</span><span>For visual demonstration only</span></div><div class="kpi-row"><div><span>Revenue trend</span><strong>+<b data-count="18">0</b>%</strong><small>Illustrative year-on-year change</small></div><div><span>Operating margin</span><strong><b data-count="24">0</b>%</strong><small>Illustrative profitability view</small></div><div><span>Free cash flow</span><strong><b data-count="68">0</b>M</strong><small>Illustrative cash movement</small></div></div><div class="large-chart"><div class="chart-title"><span>Revenue &amp; profitability trend</span><span class="legend"><i></i> Revenue <i class="line-two"></i> Margin</span></div><svg viewBox="0 0 900 300" preserveAspectRatio="none" aria-label="Illustrative line chart"><g class="chart-grid"><path d="M0 50H900M0 112H900M0 174H900M0 236H900"/></g><path class="revenue-area" d="M0 230 L112 202 L225 215 L337 168 L450 180 L562 125 L675 141 L787 82 L900 57 V300 H0Z"/><polyline class="revenue-line draw-line" points="0,230 112,202 225,215 337,168 450,180 562,125 675,141 787,82 900,57"/><polyline class="margin-line draw-line" points="0,253 112,241 225,247 337,218 450,225 562,199 675,205 787,174 900,156"/><g class="point-set"><circle cx="337" cy="168" r="5"/><circle cx="562" cy="125" r="5"/><circle cx="900" cy="57" r="5"/></g></svg><div class="chart-axis"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span><span>Current</span></div></div></div>
-    </section>
-
-    <section class="section credentials" id="credentials" aria-labelledby="credentials-title">
-      <div class="section-heading reveal"><p class="eyebrow">06 — Education &amp; credentials</p><h2 id="credentials-title">Education &amp;<br /><em>certifications.</em></h2></div>
-      <div class="credential-sequence reveal">
-        <section class="credential-group education-entry" aria-labelledby="education-group-title">
-          <h3 class="credential-group-title" id="education-group-title"><span class="credential-section-number">01</span>Education</h3>
-          <h4 class="education-degree">Bachelor’s Degree in Finance</h4>
-          <p class="education-institution">Prince Sattam bin Abdulaziz University</p>
-          <p class="education-meta"><span>2020 – 2026</span><span>GPA: 4.43 / 5.00</span></p>
-        </section>
-        <section class="credential-group" aria-labelledby="certifications-group-title">
-          <h3 class="credential-group-title" id="certifications-group-title"><span class="credential-section-number">02</span>Certifications &amp; Credentials</h3>
-          <ol class="cert-list">
-            <li><div><h4>Power BI Business Data Analysis</h4><p>Technical and Vocational Training Corporation | 2026</p></div></li>
-            <li><div><h4>Data Analysis Using Microsoft Excel</h4><p>Technical and Vocational Training Corporation | 2026</p></div></li>
-            <li><div><h4>Fundamentals of Professional Project Management (PMP-based Training)</h4><p>Quality Training Academy | 2025</p></div></li>
-          </ol>
-        </section>
-        <section class="credential-group" aria-labelledby="courses-group-title">
-          <h3 class="credential-group-title" id="courses-group-title"><span class="credential-section-number">03</span>Courses &amp; Training</h3>
-          <ul class="course-list">
-            <li><span class="course-name">Fundamentals of Corporate Finance</span><span class="course-provider">— Simplilearn SkillUP</span></li>
-            <li><span class="course-name">AI Development Program</span><span class="course-provider">— Pathy</span></li>
-            <li><span class="course-name">Corporate Finance Analyst</span><span class="course-provider">— Udemy</span></li>
-            <li><span class="course-name">Microsoft Office Suite</span><span class="course-provider">— Udemy</span></li>
-            <li><span class="course-name">Data Entry</span><span class="course-provider">— Udemy</span></li>
-            <li><span class="course-name">Technical Skills</span><span class="course-provider">— Misk Academy</span></li>
-          </ul>
-        </section>
-        <section class="credential-group core-tools-group" aria-labelledby="core-tools-title">
-          <h3 class="credential-group-title" id="core-tools-title"><span class="credential-section-number">04</span>Core Tools</h3>
-          <p class="core-tools-text">Microsoft Excel for data analysis and modeling · Power BI for visualization and business analytics · Microsoft Office Suite</p>
-        </section>
+    <section class="story-section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-aside reveal"><span class="section-number">01</span><span class="section-label">A little about me</span></div>
+      <div class="section-main">
+        <h2 class="display-heading reveal" id="about-title">Financial thinking,<br /><em>made actionable.</em></h2>
+        <div class="about-copy reveal"><p class="lead">I am a Finance graduate with an interest in financial analysis, financial reporting and data analytics.</p><p>I enjoy working with financial information, understanding business performance, and using Microsoft Excel and Power BI to organize data and present clear, meaningful insights. My academic projects and internship experience have strengthened my ability to assess performance and communicate findings through reports and visualizations.</p><p class="language-line"><strong>Languages</strong> Arabic (native) <span>·</span> English (excellent) <span>·</span> Chinese (intermediate, HSK Level 3)</p></div>
+        <div class="skill-map reveal" aria-label="Areas of interest and core skills">
+          <article><span class="skill-no">01</span><h3>Finance</h3><p>Financial statements, reporting and business performance.</p></article>
+          <article><span class="skill-no">02</span><h3>Analysis</h3><p>Ratios, trends, profitability, liquidity, solvency and cash flow.</p></article>
+          <article><span class="skill-no">03</span><h3>Planning</h3><p>Budgeting, forecasting, capital allocation and working capital.</p></article>
+          <article><span class="skill-no">04</span><h3>Data &amp; BI</h3><p>Excel, Power BI, data visualization and interpretation.</p></article>
+        </div>
+        <div class="interest-ribbon reveal"><span>Areas I’m developing</span><p>Corporate finance <i>·</i> Valuation <i>·</i> Financial modeling <i>·</i> Business intelligence</p></div>
       </div>
     </section>
 
-    <section class="contact" id="contact"><div class="contact-grid"><div class="reveal"><p class="eyebrow light">07 — Contact</p><h2>Let’s turn data into<br /><em>direction.</em></h2><p>For professional opportunities, collaboration or a conversation about finance and business intelligence, I would be glad to connect.</p></div><div class="contact-details reveal"><a href="mailto:iiwafa003@gmail.com"><span>Email</span><strong>iiwafa003@gmail.com</strong><i>↗</i></a><a href="tel:+966593041849"><span>Phone</span><strong>+966 59 304 1849</strong><i>↗</i></a><a href="https://www.linkedin.com/in/wfaabdullah" target="_blank" rel="noopener"><span>LinkedIn</span><strong>linkedin.com/in/wfaabdullah</strong><i>↗</i></a><a href="https://github.com/Wfaabdullah" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/Wfaabdullah</strong><i>↗</i></a></div></div></section>
+    <section class="experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="experience-inner">
+        <div class="section-aside reveal"><span class="section-number">02</span><span class="section-label">Professional experience</span></div>
+        <div class="section-main">
+          <h2 class="display-heading reveal" id="experience-title">Learning through<br /><em>finance in practice.</em></h2>
+          <article class="timeline-entry reveal">
+            <div class="timeline-marker"><span></span><span class="timeline-line"></span></div>
+            <div class="timeline-content">
+              <div class="timeline-heading"><div><p class="eyebrow">Finance intern · Internship</p><h3>Ensan Charity</h3></div><time datetime="2026-06">Jun — Aug 2026</time></div>
+              <p class="timeline-location">Al Kharj, Riyadh, Saudi Arabia <span>·</span> On-site</p>
+              <p class="timeline-intro">Responsibilities recorded from my internship experience:</p>
+              <ul><li>Prepared and reviewed financial statements, supporting budgeting and financial planning.</li><li>Analyzed financial data in Excel to support reporting and financial analysis.</li><li>Used Power BI to monitor performance, visualize financial data and present key insights.</li><li>Developed practical finance tools, including a Smart Savings Dashboard and a Monthly Financial Planner.</li></ul>
+            </div>
+          </article>
+          <p class="experience-note reveal">Presented as stated in my portfolio; no additional outcomes or business results are implied.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="credentials-section" id="credentials" aria-labelledby="credentials-title">
+      <div class="credentials-inner">
+        <div class="section-aside reveal"><span class="section-number">03</span><span class="section-label">Education &amp; credentials</span></div>
+        <div class="section-main">
+          <div class="credentials-heading-row"><div><h2 class="display-heading reveal" id="credentials-title">Building a foundation<br /><em>for the work ahead.</em></h2><p class="section-intro reveal">Education, credentials and courses listed in my existing portfolio.</p></div><div class="education-note reveal"><span>Education</span><strong>Bachelor’s Degree<br />in Finance</strong><p>Prince Sattam bin Abdulaziz University</p><small>2020–2026&nbsp; · &nbsp;GPA 4.43 / 5.00</small></div></div>
+          <div class="credential-gallery" aria-label="Credentials; select a tile for details">
+            <button class="credential-card reveal" type="button" data-credential="powerbi" aria-haspopup="dialog"><span class="credential-card-index">01 <span>· 2026</span></span><span class="credential-card-kicker">Credential overview</span><strong>Power BI<br /><em>Business Data Analysis</em></strong><span class="credential-issuer">Technical and Vocational Training Corporation</span><span class="credential-open">View details <b aria-hidden="true">↗</b></span></button>
+            <button class="credential-card reveal" type="button" data-credential="excel" aria-haspopup="dialog"><span class="credential-card-index">02 <span>· 2026</span></span><span class="credential-card-kicker">Credential overview</span><strong>Data Analysis Using<br /><em>Microsoft Excel</em></strong><span class="credential-issuer">Technical and Vocational Training Corporation</span><span class="credential-open">View details <b aria-hidden="true">↗</b></span></button>
+            <button class="credential-card reveal" type="button" data-credential="pmp" aria-haspopup="dialog"><span class="credential-card-index">03 <span>· 2025</span></span><span class="credential-card-kicker">Credential overview</span><strong>Fundamentals of Professional<br /><em>Project Management</em></strong><span class="credential-issuer">Quality Training Academy · PMP-based training</span><span class="credential-open">View details <b aria-hidden="true">↗</b></span></button>
+          </div>
+          <p class="credential-disclosure">Certificate image files were not included in the available portfolio source. These are typographic credential summaries, not reproductions of official certificates.</p>
+          <div class="courses-row reveal"><span class="eyebrow">Courses &amp; training</span><p><span>Fundamentals of Corporate Finance — Simplilearn SkillUP</span><span>AI Development Program — Pathy</span><span>Corporate Finance Analyst — Udemy</span><span>Microsoft Office Suite — Udemy</span><span>Data Entry — Udemy</span><span>Technical Skills — Misk Academy</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="projects-heading">
+        <div class="section-aside reveal"><span class="section-number">04</span><span class="section-label">Selected work</span></div>
+        <div class="projects-title-wrap"><h2 class="display-heading reveal" id="projects-title">Projects with<br /><em>purpose.</em></h2><p class="section-intro reveal">Explore completed case studies and clearly marked areas in preparation. Fictional company information and illustrative figures are identified within each project.</p></div>
+        <div class="project-controls reveal" aria-label="Project browsing controls"><button class="project-arrow" type="button" data-project-prev aria-label="Previous project">←</button><span class="project-count"><b data-project-current>01</b><i>/</i><span data-project-total>05</span></span><button class="project-arrow" type="button" data-project-next aria-label="Next project">→</button></div>
+      </div>
+      <div class="project-track" id="project-track" tabindex="0" aria-label="Horizontally scrollable projects">
+        <div class="project-slides" id="project-slides" aria-live="polite"></div>
+      </div>
+      <div class="project-track-footer"><span>Swipe, scroll or use the arrows to explore</span><span class="track-rule" aria-hidden="true"></span><span>End of selected work <b>↓</b></span></div>
+      <noscript><div class="no-script-projects"><p>Enable JavaScript to browse all project details within this portfolio. The case-study source files are included in the repository.</p></div></noscript>
+    </section>
+
+    <section class="approach-section" aria-labelledby="approach-title">
+      <div class="approach-inner">
+        <div class="section-aside reveal"><span class="section-number">05</span><span class="section-label">Analytical approach</span></div>
+        <div class="section-main">
+          <h2 class="display-heading reveal" id="approach-title">From raw figures<br />to <em>clear perspective.</em></h2>
+          <p class="approach-lead reveal">A careful analysis begins with organized information, a defined question and a clear explanation of what the figures can—and cannot—show.</p>
+          <div class="approach-steps"><article class="reveal"><span>01</span><h3>Organize</h3><p>Structure statements, supporting information and assumptions before drawing conclusions.</p></article><article class="reveal"><span>02</span><h3>Examine</h3><p>Look across trends, ratios, cost structures, budgets and periods in context.</p></article><article class="reveal"><span>03</span><h3>Communicate</h3><p>Present findings through concise reporting and visualizations that remain clear about scope.</p></article></div>
+          <p class="approach-footnote">Charts in project previews are tied to the supplied project files. Any illustrative case data is labeled as fictional; no real company results are represented here.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="contact-inner">
+        <div class="section-aside reveal"><span class="section-number">06</span><span class="section-label">Get in touch</span></div>
+        <div class="contact-main"><p class="eyebrow reveal">Open to opportunities &amp; conversations</p><h2 class="display-heading reveal" id="contact-title">Let’s turn data<br />into <em>direction.</em></h2><p class="contact-copy reveal">For professional opportunities, collaboration, or a conversation about finance and business intelligence, I would be glad to connect.</p>
+          <div class="contact-links reveal"><a href="mailto:iiwafa003@gmail.com"><span>Email</span><strong>iiwafa003@gmail.com</strong><i aria-hidden="true">↗</i></a><a href="tel:+966593041849"><span>Phone</span><strong>+966 59 304 1849</strong><i aria-hidden="true">↗</i></a><a href="https://www.linkedin.com/in/wfaabdullah" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/wfaabdullah</strong><i aria-hidden="true">↗</i></a><a href="https://github.com/Wfaabdullah" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>github.com/Wfaabdullah</strong><i aria-hidden="true">↗</i></a></div>
+          <a class="button button-cream cv-button reveal" href="Wafa_Abdullah_CV%2C.pdf" download="Wafa-Abdullah-CV.pdf">Download my CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <section class="project-detail-view" id="project-detail-view" aria-label="Project details" hidden>
+      <div class="project-route-bar">
+        <a class="project-return-link" href="#projects" data-back-to-projects>← Back to All Projects</a>
+        <nav class="project-route-neighbors" aria-label="Browse projects"></nav>
+      </div>
+      <div class="project-detail-content" id="project-detail-content" aria-live="polite"></div>
+      <nav class="project-bottom-navigation" aria-label="Browse projects"></nav>
+    </section>
   </main>
-  <footer><a class="brand" href="#home">Wafa <span>Abdullah</span></a><p>Finance | Data Analysis | Business Intelligence</p><p>© <span id="year"></span> Wafa Abdullah. All rights reserved.</p></footer>
-  <script src="projects.js"></script><script src="script.js"></script>
+
+  <footer class="site-footer"><a class="brand brand-footer" href="#home"><span class="brand-mark">W</span><span>Wafa <em>Abdullah</em></span></a><p>Finance <span>·</span> Data Analysis <span>·</span> Business Intelligence</p><a href="#top">Back to top ↑</a><small>© <span id="year"></span> Wafa Abdullah</small></footer>
+
+  <dialog class="credential-dialog" id="credential-dialog" aria-labelledby="credential-dialog-title"><div class="dialog-content"><button class="dialog-close" type="button" data-dialog-close aria-label="Close credential details">×</button><p class="eyebrow">Credential detail · text preview</p><span class="dialog-index" data-dialog-index></span><h2 id="credential-dialog-title"></h2><p class="dialog-provider" data-dialog-provider></p><p class="dialog-year" data-dialog-year></p><p class="dialog-disclosure">This view summarizes the credential details already listed in the portfolio. The source files did not include a certificate scan; this is not an official certificate image.</p></div></dialog>
+
+  <script src="projects.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
