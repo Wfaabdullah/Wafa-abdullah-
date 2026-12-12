@@ -337,20 +337,6 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("popstate", syncFromLocation);
   window.addEventListener("hashchange", syncFromLocation);
 
-  const credentialDialog = document.getElementById("credential-dialog");
-  const closeDialog = document.querySelector("[data-dialog-close]");
-  document.querySelectorAll("[data-credential]").forEach((button) => button.addEventListener("click", () => {
-    const item = credentials[button.dataset.credential];
-    if (!item || !credentialDialog) return;
-    credentialDialog.querySelector("[data-dialog-index]").textContent = item.index;
-    credentialDialog.querySelector("#credential-dialog-title").textContent = item.title;
-    credentialDialog.querySelector("[data-dialog-provider]").textContent = item.provider;
-    credentialDialog.querySelector("[data-dialog-year]").textContent = item.year;
-    credentialDialog.showModal();
-  }));
-  closeDialog?.addEventListener("click", () => credentialDialog?.close());
-  credentialDialog?.addEventListener("click", (event) => { if (event.target === credentialDialog) credentialDialog.close(); });
-
   const directProjectId = projectIdFromHash();
   if (directProjectId && byId.has(directProjectId)) showProjectView(byId.get(directProjectId));
 });

@@ -141,7 +141,7 @@ button { color: inherit; }
 .education-note p { margin: 0 0 8px; color: #596275; font-size: 10px; line-height: 1.6; }
 .education-note small { font-size: 8px; letter-spacing: .06em; }
 .credential-gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 53px; }
-.credential-card { position: relative; display: flex; min-height: 245px; flex-direction: column; align-items: flex-start; padding: 19px; overflow: hidden; text-align: left; border: 1px solid rgba(17,34,80,.2); background: var(--paper); cursor: pointer; transition: transform .25s var(--ease), box-shadow .25s, background .25s; }
+.credential-card { position: relative; display: flex; min-height: 245px; flex-direction: column; align-items: flex-start; padding: 19px; overflow: hidden; text-align: left; border: 1px solid rgba(17,34,80,.2); background: var(--paper); cursor: default; transition: transform .25s var(--ease), box-shadow .25s, background .25s; }
 .credential-card::after { position: absolute; top: -27px; right: -21px; width: 95px; height: 95px; border: 1px solid rgba(17,34,80,.12); border-radius: 50%; content: ""; }
 .credential-card:hover { z-index: 1; transform: translateY(-4px); background: var(--white); box-shadow: 0 14px 30px rgba(17,34,80,.08); }
 .credential-card-index { color: #6d7483; font: 500 11px var(--serif); }
@@ -150,23 +150,11 @@ button { color: inherit; }
 .credential-card strong { display: block; margin: 10px 0 12px; color: var(--navy); font: 500 clamp(18px,2.1vw,24px)/1.2 var(--serif); }
 .credential-card strong em { color: var(--blue); font-weight: 500; }
 .credential-issuer { max-width: 230px; margin-top: auto; color: #626a7b; font-size: 9px; line-height: 1.55; }
-.credential-open { position: absolute; right: 18px; bottom: 15px; display: flex; align-items: center; gap: 7px; color: var(--navy); font-size: 9px; font-weight: 700; }
-.credential-open b { font-size: 14px; font-weight: 400; }
 .credential-disclosure { margin: 13px 0 0; color: #687083; font-size: 9px; line-height: 1.6; }
 .courses-row { display: grid; grid-template-columns: 180px 1fr; gap: 22px; margin-top: 44px; padding-top: 21px; border-top: 1px solid var(--line); }
 .courses-row .eyebrow { margin: 2px 0; }
 .courses-row p { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; }
 .courses-row p span { padding: 6px 9px; border: 1px solid var(--line); color: #515d70; font-size: 9px; }
-.credential-dialog { width: min(540px, calc(100% - 32px)); max-width: 540px; padding: 0; border: 0; background: transparent; color: var(--ink); }
-.credential-dialog::backdrop { background: rgba(9,20,43,.72); backdrop-filter: blur(3px); }
-.dialog-content { position: relative; padding: clamp(28px,6vw,52px); border: 1px solid rgba(17,34,80,.2); background: var(--paper); box-shadow: 0 24px 70px rgba(0,0,0,.18); }
-.dialog-close { position: absolute; top: 12px; right: 15px; width: 42px; height: 42px; border: 1px solid var(--line); background: transparent; color: var(--navy); font-size: 24px; cursor: pointer; }
-.dialog-index { display: block; margin: 26px 0 12px; color: #7d786f; font: 500 14px var(--serif); }
-.dialog-content h2 { margin: 0; color: var(--navy); font: 500 clamp(30px,7vw,42px)/1.05 var(--serif); }
-.dialog-provider { margin: 19px 0 5px; color: #4f5a6f; font-size: 13px; }
-.dialog-year { color: #777e8b; font-size: 11px; }
-.dialog-disclosure { margin: 24px 0 0; padding-top: 15px; border-top: 1px solid var(--line); color: #6a7180; font-size: 10px; line-height: 1.7; }
-
 .projects-section { padding: clamp(82px, 10vw, 136px) 0 55px; overflow: hidden; background: var(--paper); }
 .projects-heading { display: grid; grid-template-columns: minmax(145px,.32fr) minmax(0,1fr) auto; align-items: end; gap: clamp(36px,8vw,120px); padding: 0 var(--page-pad) 45px; }
 .projects-heading .section-aside { align-self: start; }
@@ -322,7 +310,6 @@ button { color: inherit; }
   .credential-gallery { gap: 9px; }
   .credential-card { min-height: 222px; padding: 14px; }
   .credential-card strong { font-size: 19px; }
-  .credential-open { right: 12px; bottom: 11px; font-size: 8px; }
   .courses-row { grid-template-columns: 1fr; gap: 10px; }
   .projects-heading { grid-template-columns: 1fr auto; gap: 20px; padding-bottom: 28px; }
   .projects-heading .section-aside { grid-column: 1 / -1; }
