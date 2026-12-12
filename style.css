@@ -153,8 +153,8 @@ button { color: inherit; }
 .credential-disclosure { margin: 13px 0 0; color: #687083; font-size: 9px; line-height: 1.6; }
 .courses-row { display: grid; grid-template-columns: 180px 1fr; gap: 22px; margin-top: 44px; padding-top: 21px; border-top: 1px solid var(--line); }
 .courses-row .eyebrow { margin: 2px 0; }
-.courses-row p { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; }
-.courses-row p span { padding: 6px 9px; border: 1px solid var(--line); color: #515d70; font-size: 9px; }
+.courses-row p { display: flex; flex-wrap: wrap; gap: 9px; margin: 0; }
+.courses-row p span { display: inline-flex; min-height: 42px; max-width: 100%; align-items: center; padding: 10px 14px; border: 1px solid var(--blue); background: var(--blue); color: #fff; font-size: 11px; font-weight: 500; line-height: 1.4; overflow-wrap: anywhere; }
 .projects-section { padding: clamp(82px, 10vw, 136px) 0 55px; overflow: hidden; background: var(--paper); }
 .projects-heading { display: grid; grid-template-columns: minmax(145px,.32fr) minmax(0,1fr) auto; align-items: end; gap: clamp(36px,8vw,120px); padding: 0 var(--page-pad) 45px; }
 .projects-heading .section-aside { align-self: start; }
